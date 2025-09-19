@@ -13,7 +13,7 @@ const Account = () => {
     if (!token) return;
 
     axios
-      .get("http://localhost:5000/api/auth/me", {
+      .get("https://eventsathi-backend.onrender.com/api/auth/me", {
         headers: { Authorization: `Bearer ${token}` },
       })
       .then((res) => {

@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5000/api/feedback';
+const API_URL = 'https://eventsathi-backend.onrender.com/api/feedback';
 
 /**
  * Submit user feedback

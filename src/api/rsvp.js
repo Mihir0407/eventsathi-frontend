@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const RSVP_API_URL = 'http://localhost:5000/api/rsvps';
+const RSVP_API_URL = 'https://eventsathi-backend.onrender.com/api/rsvps';
 
 // Create a new RSVP with error handling and immutability
 export const createRSVP = async (rsvpData) => {
