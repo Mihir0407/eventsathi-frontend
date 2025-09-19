@@ -27,7 +27,7 @@ const EditEventPage = () => {
     const fetchEvent = async () => {
       try {
         const token = localStorage.getItem("token");
-        const res = await axios.get(`http://localhost:5000/api/events/${id}`, {
+        const res = await axios.get(`https://eventsathi-backend.onrender.com/api/events/${id}`, {
           headers: { Authorization: `Bearer ${token}` },
         });
 
@@ -81,7 +81,7 @@ const EditEventPage = () => {
       if (image) formData.append("image", image);
       if (qrCode) formData.append("qrCode", qrCode); // ✅ append new QR code
 
-      await axios.put(`http://localhost:5000/api/events/${id}`, formData, {
+      await axios.put(`https://eventsathi-backend.onrender.com/api/events/${id}`, formData, {
         headers: {
           Authorization: `Bearer ${token}`,
           "Content-Type": "multipart/form-data",

@@ -21,7 +21,7 @@ function EventPage() {
   useEffect(() => {
     const fetchEvent = async () => {
       try {
-        const response = await axios.get(`http://localhost:5000/api/events/${id}`);
+        const response = await axios.get(`https://eventsathi-backend.onrender.com/api/events/${id}`);
         setEvent(response.data);
       } catch (error) {
         console.error("Error fetching event:", error);
@@ -87,7 +87,7 @@ function EventPage() {
 
   const resolveImageUrl = (image) => {
     if (!image) return "";
-    return image.startsWith("http") ? image : `http://localhost:5000/uploads/${image}`;
+    return image.startsWith("http") ? image : `https://eventsathi-backend.onrender.com/uploads/${image}`;
   };
 
   if (loading) return <p className="loading-text">Loading event details...</p>;
