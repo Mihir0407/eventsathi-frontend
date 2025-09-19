@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.dashboard-container h1,
+.dashboard-container h2,
+.dashboard-container h3 {
+  color: #f75990;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.create-btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #f75990, #fd8b63);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-bottom: 30px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.create-btn:hover {
+  background: linear-gradient(90deg, #fd8b63, #f75990);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.event-card {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 247, 249, 0.95) 0%,
+    rgba(255, 228, 233, 0.95) 100%
+  );
+  border-left: 5px solid #f75990;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+.event-card::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 150px;
+  height: 150px;
+  background: rgba(247, 89, 144, 0.2);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.event-card h3 {
+  color: #f75990;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.event-card p {
+  color: #555;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  position: relative;
+  z-index: 1;
+}
+
+.event-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: #eee;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.no-image {
+  width: 100%;
+  height: 200px;
+  background-color: #eee;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 1rem;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.sub-events,
+.rsvp-list {
+  margin-top: 15px;
+  padding: 15px;
+  background: rgba(253, 139, 99, 0.08);
+  border-radius: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+.sub-events h4,
+.rsvp-list h4 {
+  margin-top: 0;
+  color: #f75990;
+  font-weight: bold;
+}
+
+.sub-events ul,
+.rsvp-list ul {
+  list-style: disc;
+  margin-left: 20px;
+  color: #444;
+  font-size: 0.9rem;
+}
+
+.event-buttons {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.event-buttons button {
+  flex: 1;
+  padding: 10px;
+  background: linear-gradient(90deg, #f75990, #fd8b63);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.event-buttons button:hover {
+  background: linear-gradient(90deg, #fd8b63, #f75990);
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+  margin-top: 50px;
+}
+
+.no-events {
+  text-align: center;
+  color: #999;
+  font-size: 1rem;
+  margin-top: 40px;
+}
+
+.rsvp-summary {
+  margin-top: 15px;
+  background: #fdf0f7;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.rsvp-summary h4 {
+  margin-bottom: 8px;
+  color: #d6336c;
+}
+
+.rsvp-summary h5 {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.rsvp-summary ul {
+  list-style: disc inside;
+  margin-left: 10px;
+}
+
+.rsvp-summary ul li {
+  margin-bottom: 4px;
+}
+
+/* ✅ Mobile Responsive Breakpoint */
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 15px;
+    margin: 20px 10px;
+  }
+
+  .event-card {
+    padding: 15px;
+  }
+
+  .event-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .event-card p {
+    font-size: 0.85rem;
+  }
+
+  .create-btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  .event-buttons {
+    flex-direction: column;
+  }
+
+  .event-buttons button {
+    width: 100%;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}

@@ -1,0 +1,189 @@
+/* ==========================================================
+   GLOBAL STYLES
+========================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(45deg, #f75990, #fd8b63);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ==========================================================
+   GLOBAL ELEMENTS
+========================================================== */
+h1, h2, h3 {
+  color: #333;
+  margin-bottom: 24px;
+  font-weight: bold;
+}
+
+p {
+  color: #444;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.5);
+  background: rgba(255,255,255,0.5);
+  color: #333;
+  font-size: 16px;
+  transition: background 0.3s ease, border 0.3s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  background: rgba(255,255,255,0.8);
+  border-color: #f75990;
+}
+
+button {
+  width: 100%;
+  background: #f75990;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #fd8b63;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.link {
+  color: #f75990;
+  cursor: pointer;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: underline;
+}
+
+.link:hover {
+  color: #fd8b63;
+}
+
+/* Floating Animation */
+@keyframes float {
+  0%   { transform: translateY(0px);}
+  50%  { transform: translateY(-10px);}
+  100% { transform: translateY(0px);}
+}
+
+/* ==========================================================
+   AUTH STYLES
+========================================================== */
+.auth-container {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  max-width: 600px;
+  width: 90%;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  animation: float 3s ease-in-out infinite;
+  text-align: center;
+  margin: 40px auto;
+  transition: transform 0.3s ease;
+}
+
+.auth-container:hover {
+  transform: translateY(-5px);
+}
+
+.auth-container h2 {
+  text-align: center;
+  color: #f75990;
+  margin-bottom: 30px;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-container label {
+  display: block;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.auth-btn {
+  background: #f75990;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.auth-btn:hover {
+  background: #d83f6e;
+}
+
+/* ==========================================================
+   RESPONSIVE STYLES (Mobile First)
+========================================================== */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+
+  .auth-container {
+    padding: 25px 20px;
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  input,
+  textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  button,
+  .auth-btn {
+    font-size: 15px;
+    padding: 10px 16px;
+  }
+
+  h1, h2, h3 {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .auth-container h2 {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,129 @@
+.footer {
+  background: #0d1027;
+  color: #ffffffcc;
+  padding: 40px 20px;
+  font-size: 0.95rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer h3,
+.footer h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #f75990;
+}
+
+.footer-description {
+  margin-bottom: 20px;
+  color: #aaa;
+  max-width: 400px;
+}
+
+.footer-links,
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li,
+.contact-list li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ffffffcc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #f75990;
+}
+
+.social-icons a {
+  color: #ffffffcc;
+  margin-right: 15px;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #f75990;
+}
+
+.contact-list i {
+  color: #f75990;
+  margin-right: 8px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #ffffff22;
+  font-size: 0.85rem;
+  color: #888;
+}
+/* Feedback Form Section */
+.feedback-section h4 {
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid #ffffff22;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 0.95rem;
+  resize: none;
+  outline: none;
+}
+
+.feedback-form input::placeholder,
+.feedback-form textarea::placeholder {
+  color: #ccc;
+}
+
+.feedback-form button {
+  background-color: #fd8b63;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.feedback-form button:hover {
+  background-color: #f75990;
+}

@@ -1,0 +1,252 @@
+.create-event-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.create-event-container h2 {
+  text-align: center;
+  color: #f75990;
+  margin-bottom: 30px;
+}
+
+.create-event-container input,
+.create-event-container textarea,
+.create-event-container select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+.create-event-container input::placeholder,
+.create-event-container textarea::placeholder {
+  font-style: italic;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.create-event-container .form-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.create-event-container .form-row input {
+  flex: 1;
+  min-width: 120px;
+}
+
+.create-event-container form textarea {
+  min-height: 80px;
+}
+
+.create-event-container button {
+  background-color: #f75990;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s ease-in-out;
+}
+
+.create-event-container button:hover {
+  background-color: #ff94b8;
+  transform: translateY(-1px);
+}
+
+.sub-event {
+  background: #fdf2f6;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.sub-event input {
+  margin-bottom: 10px;
+}
+
+.sub-event button {
+  background: #e74c3c;
+  color: #fff;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.sub-event button:hover {
+  background: #c0392b;
+  transform: translateY(-1px);
+}
+
+.remove-button {
+  background: #f75990;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-top: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.remove-button:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.add-button {
+  background: #ffe2ec;
+  color: #f75990;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s ease-in-out;
+}
+
+.add-button:hover {
+  background: #ffd9e6;
+  transform: translateY(-1px);
+}
+
+.button-row {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cancel-button {
+  background: #fda5c2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.cancel-button:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.submit-button {
+  background: linear-gradient(to right, #f75990, #fd8bba);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease-in-out;
+}
+
+.submit-button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.image-preview {
+  max-width: 200px;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 4px;
+  border: 1px solid #eee;
+  padding: 4px;
+  background: #fafafa;
+}
+
+.image-label,
+.checkbox-label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Responsive layout for small screens */
+@media (max-width: 480px) {
+  .create-event-container {
+    padding: 20px;
+  }
+
+  .button-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .image-preview {
+    max-width: 100%;
+  }
+}
+.autocomplete-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+.checkbox-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+  font-weight: 500;
+  color: #333;
+}
+
+.checkbox-inline input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+.upi-label {
+  display: block;
+  margin-top: 20px;
+  font-weight: 500;
+  color: #333;
+}
+
+.upi-label input {
+  margin-top: 8px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.image-label input[type="file"] {
+  display: block;
+  margin-top: 10px;
+}
+
+.image-label img,
+.upi-label img {
+  margin-top: 10px;
+  max-width: 200px;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid #eee;
+  background: #fafafa;
+  padding: 4px;
+}

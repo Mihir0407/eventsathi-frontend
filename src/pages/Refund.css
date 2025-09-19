@@ -1,0 +1,58 @@
+.refund-policy {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 40px 30px;
+  background-color: #fafafa;
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Main Title */
+.refund-policy h1 {
+  font-size: 2rem;
+  color: #f75990;
+  margin-bottom: 25px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Section Headings */
+.refund-policy h3 {
+  font-size: 1.4rem;
+  color: #fd8b63;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+.refund-policy p {
+  margin-bottom: 20px;
+}
+
+/* Bullet Lists */
+.refund-policy ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+.refund-policy ul li {
+  margin-bottom: 10px;
+}
+
+/* Links */
+.refund-policy a {
+  color: #f75990;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.refund-policy a:hover {
+  color: #fd8b63;
+  text-decoration: none;
+}

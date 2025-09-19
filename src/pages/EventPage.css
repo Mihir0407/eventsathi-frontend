@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Base Container */
+.event-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #444;
+  box-sizing: border-box;
+}
+
+/* Event Title */
+.event-title {
+  color: #f75990;
+  font-size: 2.25rem;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Event Details */
+.event-details p {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+/* Event Image */
+.event-image {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  margin-top: 25px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Sub-Events */
+.sub-event-list {
+  margin-top: 35px;
+}
+
+.sub-event-list h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.sub-event-item {
+  background: #f9f9f9;
+  padding: 18px 20px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.sub-event-item:hover {
+  box-shadow: 0 0 12px rgba(247, 89, 144, 0.3);
+}
+
+.sub-event-item h4 {
+  margin-bottom: 12px;
+  color: #f75990;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* RSVP Section */
+.rsvp-section {
+  margin-top: 35px;
+}
+
+.rsvp-section h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.rsvp-section form input,
+.rsvp-section form select {
+  width: 100%;
+  margin: 12px 0;
+  padding: 14px 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+.rsvp-section form input:focus,
+.rsvp-section form select:focus {
+  border-color: #f75990;
+  box-shadow: 0 0 6px rgba(247, 89, 144, 0.5);
+  outline: none;
+}
+
+.rsvp-section form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: linear-gradient(90deg, #f75990, #fd8b63);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.3s ease;
+}
+
+.rsvp-section form button:hover:not(:disabled) {
+  background: linear-gradient(90deg, #fd8b63, #f75990);
+}
+
+/* RSVP Feedback */
+.input-helper-text {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  font-style: italic;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.rsvp-success {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #28a745;
+}
+
+.rsvp-error {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #dc3545;
+}
+
+/* Gift Section */
+.gift-section {
+  margin-top: 45px;
+  text-align: center;
+}
+
+.gift-section h3 {
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Amazon Gift Button */
+.amazon-link {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 28px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, #f75990, #fd8b63);
+  text-decoration: none;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 12px rgba(247, 89, 144, 0.5);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.amazon-link:hover,
+.amazon-link:focus {
+  background: linear-gradient(90deg, #fd8b63, #f75990);
+  box-shadow: 0 6px 18px rgba(253, 139, 99, 0.8);
+  outline: none;
+}
+
+/* Copy Button */
+.copy-button {
+  margin-top: 5px;
+  padding: 10px 20px;
+  background: #f75990;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.copy-button:hover {
+  background: #fd8b63;
+}
+
+/* QR Section */
+.qr-section {
+  margin-top: 20px;
+}
+
+.qr-image {
+  max-width: 150px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(247, 89, 144, 0.5);
+}
+
+/* Loading and Error Text */
+.loading-text,
+.error-text {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+/* Responsive styles (add yours here) */

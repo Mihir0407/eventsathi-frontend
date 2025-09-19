@@ -1,0 +1,164 @@
+.edit-event-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  padding: 30px;
+  overflow-x: hidden;
+}
+
+.edit-event-form {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: floatIn 0.5s ease-in-out;
+  box-sizing: border-box;
+}
+
+.edit-event-form h2 {
+  text-align: center;
+  color: #ff4e8b;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.edit-event-form input,
+.edit-event-form textarea,
+.edit-event-form select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.edit-event-form input:focus,
+.edit-event-form textarea:focus,
+.edit-event-form select:focus {
+  border-color: #ff4e8b;
+}
+
+.edit-event-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.date-time-group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap; /* Responsive support */
+}
+
+.date-time-group > input,
+.date-time-group > select {
+  flex: 1 1 100%;
+}
+
+.form-group.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: flex-start;
+}
+
+.form-group.checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+
+.edit-event-form button {
+  background: #ff4e8b;
+  color: #fff;
+  padding: 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+}
+
+.edit-event-form button:hover {
+  background: #ff3366;
+}
+
+@keyframes floatIn {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ✅ Responsive Fixes */
+@media (max-width: 768px) {
+  .edit-event-form {
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .edit-event-form h2 {
+    font-size: 24px;
+  }
+
+  .edit-event-form input,
+  .edit-event-form textarea,
+  .edit-event-form select {
+    font-size: 15px;
+  }
+
+  .edit-event-form button {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .date-time-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .edit-event-page {
+    padding: 20px 10px;
+  }
+
+  .edit-event-form {
+    padding: 15px;
+  }
+
+  .edit-event-form h2 {
+    font-size: 20px;
+  }
+
+  .edit-event-form button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .form-group.checkbox {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+.preview-image {
+  max-width: 200px;
+  height: auto;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}

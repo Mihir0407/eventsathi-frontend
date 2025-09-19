@@ -1,0 +1,28 @@
+.feedback-list-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  color: #333;
+}
+
+.feedback-list {
+  list-style: none;
+  padding: 0;
+}
+
+.feedback-item {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.feedback-item h4 {
+  margin: 0 0 5px;
+  color: #f75990;
+}
+
+.feedback-item p {
+  margin: 0;
+  color: #555;
+}
