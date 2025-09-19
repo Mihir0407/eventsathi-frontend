@@ -239,7 +239,7 @@ const SignupPage = () => {
         <button
           type="button"
           onClick={() => {
-            window.location.href = "http://localhost:5000/api/auth/google";
+            window.location.href = "https://eventsathi-backend.onrender.com/api/auth/google";
           }}
           className="w-full mt-3 py-2 rounded shadow-sm flex items-center justify-center border border-gray-300 font-semibold text-gray-700"
         >

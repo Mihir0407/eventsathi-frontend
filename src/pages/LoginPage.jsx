@@ -37,7 +37,7 @@ function LoginPage() {
         }
 
         // Verify OTP
-        const res = await axios.post("http://localhost:5000/api/auth/verify-email-otp", { email, otp });
+        const res = await axios.post("https://eventsathi-backend.onrender.com/api/auth/verify-email-otp", { email, otp });
         const { token, user } = res.data;
 
         if (token) {
@@ -50,7 +50,7 @@ function LoginPage() {
         }
       } else {
         // Normal login
-        const res = await axios.post("http://localhost:5000/api/auth/login", { email, password });
+        const res = await axios.post("https://eventsathi-backend.onrender.com/api/auth/login", { email, password });
         const { token, user } = res.data;
 
         if (token) {
@@ -78,7 +78,7 @@ function LoginPage() {
 
     try {
       setLoading(true);
-      await axios.post("http://localhost:5000/api/auth/send-email-otp", { email });
+      await axios.post("https://eventsathi-backend.onrender.com/api/auth/send-email-otp", { email });
       setOtpSent(true);
       alert("OTP sent to your email.");
     } catch (error) {
@@ -94,7 +94,7 @@ function LoginPage() {
       alert("Please accept Terms and Conditions to continue with Google.");
       return;
     }
-    window.location.href = "http://localhost:5000/api/auth/google";
+    window.location.href = "https://eventsathi-backend.onrender.com/api/auth/google";
   };
 
   const toggleOtpLogin = () => {
